@@ -59,6 +59,7 @@ export default function ShoppingCart({ cart = [], onIncreaseQuantity, onDecrease
               <TableCell sx={{ color: "#475569" }}>Qty</TableCell>
               <TableCell sx={{ color: "#475569" }}>Price</TableCell>
               <TableCell sx={{ color: "#475569" }}>Total</TableCell>
+              <TableCell sx={{ color: "#475569" }}>Action</TableCell>
               <TableCell />
             </TableRow>
           </TableHead>
