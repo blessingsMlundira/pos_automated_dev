@@ -50,7 +50,7 @@ const Sidebar = ({ open = true, onToggle }) => {
 
   // Cashiers should only see Sales and Sales History links
   const menuItems = isCashier
-    ? baseMenu.filter((it) => ["/sales", "/sales-history"].includes(it.path))
+    ? baseMenu.filter((it) => ["/sales", "/sales-history", "/pos", "/cash-up"].includes(it.path))
     : [
         ...baseMenu,
         ...(isAdmin ? [{ text: "Users", icon: <Dashboard />, path: "/users" }] : [])
